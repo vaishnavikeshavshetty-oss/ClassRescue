@@ -1,0 +1,6 @@
+@import "tailwindcss";
+body{font-family:Sora,system-ui,sans-serif;background:#0b1030;color:#e8eaff}
+.card{background:#141a45;border:1px solid #2b3270;border-radius:14px;padding:1.25rem}
+.btn{display:inline-flex;gap:.5rem;align-items:center;background:#7c3aed;border-radius:9px;padding:.55rem 1rem;font-weight:600;cursor:pointer;transition:.2s}
+.btn:hover{background:#8b5cf6}.btn:disabled{opacity:.5}
+.ghost{background:#262d68}.ghost:hover{background:#343c85}
